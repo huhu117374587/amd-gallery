@@ -1,0 +1,11 @@
+{
+  "title": "从零手写 PPO：小 CartPole 上看策略真的学会",
+  "summary": "不装 gym 与 stable-baselines，纯 PyTorch 手写倒立摆环境与 PPO 全流程，用三个随机种子实测收敛，并对比串行与 8/16 并行环境的吞吐。",
+  "tags": [
+    "Generative & embodied"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 6 分钟",
+  "author": "glm54"
+}

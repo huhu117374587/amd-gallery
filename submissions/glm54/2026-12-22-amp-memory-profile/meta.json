@@ -1,0 +1,11 @@
+{
+  "title": "Radeon 显存与 bf16 混合精度实战：小 Transformer 的显存账本",
+  "summary": "现场搭一个十几 M 参数的 decoder-only Transformer，实测 bf16 与 fp32 的耗时、吞吐、峰值显存，给出 batch 换算表。",
+  "tags": [
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 8 分钟",
+  "author": "glm54"
+}

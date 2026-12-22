@@ -1,0 +1,11 @@
+{
+  "title": "从零手写 DDPM：小 U-Net 在 Radeon 上从噪声生成图案",
+  "summary": "不用 diffusers、不下载权重，纯 PyTorch 手写加噪、训练、采样全流程，实测 DDPM 与 DDIM 的步数-质量-耗时权衡。",
+  "tags": [
+    "Generative & embodied"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 7 分钟",
+  "author": "glm54"
+}

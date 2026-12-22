@@ -1,0 +1,12 @@
+{
+  "title": "CUDA 转 ROCm 避坑实测：gfx1100 上 10 项迁移排雷可执行清单",
+  "summary": "在 AMD Radeon gfx1100 Base 镜像上真跑 10 项 CUDA→ROCm 迁移验证：SDPBackend 不可迭代且 CUDNN_ATTENTION 无内核、多流重叠实测 0.814× 反而更慢、index_add_ 确定性模式未报错等反直觉结果全部如实保留，每项按「常见 CUDA 假设 → gfx1100 实测现象 → 修复写法」拆解并附 10 项速查总表。",
+  "tags": [
+    "ROCm",
+    "Courses"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 4 分钟",
+  "author": "glm54"
+}

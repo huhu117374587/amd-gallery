@@ -1,0 +1,12 @@
+{
+  "title": "手写 40 行 Muon 优化器：gfx1100 实测 loss 低 9 倍，单步慢 2.5 倍",
+  "summary": "纯 PyTorch 手写 Muon（5 步 Newton-Schulz 正交化，1D/embedding 回退 AdamW），在约 10M 参数小型 Transformer 合成语言任务上与 AdamW 同初始化、同步数、双种子对照：Muon 平均最终 val_loss 0.0726 vs AdamW 0.6510、峰值显存更低，但单步慢 2.1–2.7 倍；并诚实复盘初始 loss≈250、50% 阈值提前失效与任务规模限制。",
+  "tags": [
+    "Fine-tuning",
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 4 分钟",
+  "author": "glm54"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "torch.compile 在 ROCm 上到底快多少：编译耗时与 graph break 实测",
+  "summary": "用一个 Transformer block 做三档对照，实测 Inductor 的首次编译耗时、稳态加速比，以及 graph break 与动态 shape 如何让收益归零。",
+  "tags": [
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 15 分钟（含编译）",
+  "author": "glm54"
+}

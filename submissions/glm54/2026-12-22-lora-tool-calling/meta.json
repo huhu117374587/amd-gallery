@@ -1,0 +1,14 @@
+{
+  "title": "10 分钟 LoRA 微调：让 0.6B 模型学会工具调用 JSON",
+  "summary": "在 Radeon Cloud 上用自造数据集对 Qwen3-0.6B 做 LoRA 微调，把自然语言指令变成合法的工具调用 JSON。",
+  "tags": [
+    "Fine-tuning"
+  ],
+  "image": "Base",
+  "deps": [
+    "modelscope",
+    "peft"
+  ],
+  "estimated_runtime": "约 30 分钟（含模型下载与 40 步训练）",
+  "author": "glm54"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "PyTorch on ROCm 算子基准实测：GEMM/Conv2d/FFT 与三个加速开关",
+  "summary": "用统一计时口径实测 GEMM、Conv2d、FFT 三类算子，量化 MIOpen autotune、channels_last 与 bf16 各自的收益。",
+  "tags": [
+    "Kernel"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 12 分钟",
+  "author": "glm54"
+}

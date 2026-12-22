@@ -1,0 +1,9 @@
+{
+  "title": "ROCm 排障手册：Radeon Cloud 上最常见的 10 个报错与修复",
+  "summary": "面向 Radeon Cloud Base 镜像用户的 ROCm 排障手册：环境自检 + 10 个高频报错的四段式修复（GPU 不可见、装错 torch、OOM、MIOpen、HIP 编译等），附速查表。",
+  "tags": ["ROCm", "Troubleshooting"],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 1 分钟",
+  "author": "glm54"
+}

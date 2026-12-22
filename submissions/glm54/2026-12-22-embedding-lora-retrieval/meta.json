@@ -1,0 +1,15 @@
+{
+  "title": "微调 Qwen3-Embedding-0.6B：小样本对比学习让检索提升多少",
+  "summary": "用 24 条自造文档和 14 条 query，通过 LoRA + InfoNCE 微调 embedding 模型，实测 Recall@1/@3 与 MRR 的前后变化。",
+  "tags": [
+    "Fine-tuning"
+  ],
+  "image": "Base",
+  "deps": [
+    "modelscope",
+    "transformers",
+    "peft"
+  ],
+  "estimated_runtime": "约 10 分钟",
+  "author": "glm54"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "0.6B 小模型手写多步 Agent：ReAct 与强制 JSON 谁更稳",
+  "summary": "不用任何 Agent 框架，手写工具循环，让 Qwen3-0.6B 在 14 道题上实测 ReAct 与强制 JSON 的格式合法率、正确率与延迟。",
+  "tags": [
+    "Agent"
+  ],
+  "image": "Base",
+  "deps": [
+    "modelscope",
+    "transformers"
+  ],
+  "estimated_runtime": "约 10 分钟",
+  "author": "glm54"
+}

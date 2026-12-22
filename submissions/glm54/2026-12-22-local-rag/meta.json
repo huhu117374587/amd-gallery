@@ -1,0 +1,14 @@
+{
+  "title": "手写本地 RAG：开卷比闭卷到底强多少",
+  "summary": "不用 LangChain 与 faiss，手写切块、向量化、余弦检索与拼上下文，用 12 道题实测闭卷、top-1、top-3 三组的关键词命中率与生成耗时。",
+  "tags": [
+    "Generative & embodied"
+  ],
+  "image": "Base",
+  "deps": [
+    "modelscope",
+    "transformers"
+  ],
+  "estimated_runtime": "约 8 分钟",
+  "author": "glm54"
+}

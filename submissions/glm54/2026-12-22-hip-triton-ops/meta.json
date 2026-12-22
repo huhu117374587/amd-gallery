@@ -1,0 +1,11 @@
+{
+  "title": "手写 Radeon 算子：HIP 向量加与 Triton 融合激活实测",
+  "summary": "从零手写 HIP 与 Triton 两套 elementwise 算子，与 PyTorch 内置对照，实测带宽与 Roofline 受限类型。",
+  "tags": [
+    "Kernel"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 15 分钟（含 HIP 编译）",
+  "author": "glm54"
+}

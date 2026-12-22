@@ -1,0 +1,13 @@
+{
+  "title": "0.6B 模型在 Radeon 上的推理实测：prefill 与 decode 谁更慢",
+  "summary": "手写计时函数拆开 prefill 与逐 token decode，实测 Qwen3-0.6B 在 fp32/bf16、batch 1/4/8 与 KV cache 开关下的延迟与吞吐。",
+  "tags": [
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [
+    "modelscope"
+  ],
+  "estimated_runtime": "约 12 分钟",
+  "author": "glm54"
+}

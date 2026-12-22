@@ -1,0 +1,12 @@
+{
+  "title": "借鉴 Liger-Kernel：纯 Triton 融合交叉熵在 gfx1100 省显存 86%",
+  "summary": "借鉴 Liger-Kernel 思路，用纯 Triton 分块 Online LogSumExp 实现不物化完整 [N,V] logits 的融合线性交叉熵；在 Qwen3 词表 151,936 下 N=4096 峰值显存从 3.480 GiB 降到 0.491 GiB（降 85.90%），并诚实量化 12–15 倍耗时代价与 target-v0 分块偏移踩坑。",
+  "tags": [
+    "Kernel",
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 5 分钟",
+  "author": "glm54"
+}

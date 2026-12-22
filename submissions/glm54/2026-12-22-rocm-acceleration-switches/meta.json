@@ -1,0 +1,12 @@
+{
+  "title": "ROCm 加速开关实测：SDPA 显存省 98%，TunableOp 小批提速 1.7 倍",
+  "summary": "在 AMD Radeon gfx1100 上不改模型代码，实测 SDPA 换 FLASH/EFFICIENT 后显存从 4880 MiB 降到 33/64 MiB、延迟降 3.2–5.4 倍，以及 TunableOp 在小 M GEMM 上的 1.2–1.7 倍收益与首次寻优代价。",
+  "tags": [
+    "ROCm",
+    "Kernel"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 5 分钟",
+  "author": "glm54"
+}

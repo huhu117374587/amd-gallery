@@ -1,0 +1,11 @@
+{
+  "title": "ROCm 上机第一课：8 个练习带你从 rocm-smi 走到第一个内核",
+  "summary": "写给第一次拿到 Radeon 实例的新手：用大白话讲清 GPU 张量、异步同步、HIP 与 Triton 内核，每个练习都有可运行代码与观察点。",
+  "tags": [
+    "Courses"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 6 分钟",
+  "author": "glm54"
+}

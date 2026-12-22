@@ -1,0 +1,12 @@
+{
+  "title": "手写 FSM 掩码解码：0.6B 模型 Schema 完整率从 80% 拉满到 100%",
+  "summary": "在 AMD Radeon gfx1100 上用 Qwen3-0.6B 跑 15 条中文商品抽取：对照裸 Prompt 与手写 PyTorch LogitsProcessor 字符级 FSM 掩码。两组 JSON 合法率同为 100%，但 FSM 把 Schema 完整率从 80% 拉到 100%、gold 全中率从 73.3% 提到 86.7%，单 token 掩码开销 0.4808 ms，峰值显存几乎不变。附 FSM advance 重复键名踩坑复盘与 Prompt vs FSM 决策表。",
+  "tags": [
+    "Agent",
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 90 秒",
+  "author": "glm54"
+}

@@ -1,0 +1,11 @@
+{
+  "title": "给训练循环看病：用 rocm-smi 与 profiler 找出真瓶颈",
+  "summary": "构造四个典型\"病症\"训练循环，用 rocm-smi 采集温度功耗时钟、用 profiler 抓 kernel 分布，教你怎么从数据里读出瓶颈是谁。",
+  "tags": [
+    "ROCm"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 5 分钟",
+  "author": "glm54"
+}

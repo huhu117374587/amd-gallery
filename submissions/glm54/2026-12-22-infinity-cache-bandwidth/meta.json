@@ -1,0 +1,11 @@
+{
+  "title": "实测 gfx1100 96 MB Infinity Cache 带宽悬崖：48→80 MB 暴跌近 2 倍",
+  "summary": "扫描 4–1024 MB 工作集，实测 copy/scale/triad 带宽在 48→80 MB 间跌落 1.83–1.99 倍，拆解 96 MB L3 缓存与 GDDR6 带宽口径。",
+  "tags": [
+    "Kernel"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 3 分钟",
+  "author": "glm54"
+}

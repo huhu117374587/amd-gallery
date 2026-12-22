@@ -1,0 +1,11 @@
+{
+  "title": "RDNA3 手写 Triton Softmax：num_stages 几乎无效，exp2 折叠提速 9%",
+  "summary": "手写 Triton Online Softmax，在 M=4096、N=1024–8192 上实测 num_stages 与 exp2 折叠，给出 bf16 提速 8–9% 与相对 PyTorch 的拐点。",
+  "tags": [
+    "Kernel"
+  ],
+  "image": "Base",
+  "deps": [],
+  "estimated_runtime": "约 4 分钟",
+  "author": "glm54"
+}
